@@ -1,0 +1,10 @@
+{
+  "appId": "com.elo.notas",
+  "appName": "Elo",
+  "webDir": "dist",
+  "backgroundColor": "#f8f9fb",
+  "server": { "androidScheme": "https", "iosScheme": "capacitor" },
+  "ios": { "contentInset": "automatic", "backgroundColor": "#f8f9fb" },
+  "android": { "backgroundColor": "#f8f9fb", "allowMixedContent": false },
+  "plugins": { "CapacitorSQLite": { "iosDatabaseLocation": "Library/CapacitorDatabase", "iosIsEncryption": false, "androidIsEncryption": false } }
+}

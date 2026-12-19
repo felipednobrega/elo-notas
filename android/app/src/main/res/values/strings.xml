@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Elo</string>
+    <string name="title_activity_main">Elo</string>
+    <string name="package_name">com.elo.notas</string>
+    <string name="custom_url_scheme">com.elo.notas</string>
+</resources>

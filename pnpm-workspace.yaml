@@ -1,0 +1,6 @@
+allowBuilds:
+  electron: true
+  esbuild: true
+  puppeteer: false
+  electron-winstaller: false
+  core-js: false

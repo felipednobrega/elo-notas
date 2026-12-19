@@ -1,0 +1,8 @@
+node_modules
+release
+android
+ios
+data
+.git
+test-results
+desktop
